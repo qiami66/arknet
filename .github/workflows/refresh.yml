@@ -43,7 +43,7 @@ jobs:
           git config user.name "arknet-bot"
           git config user.email "arknet-bot@users.noreply.github.com"
           git add nodes_full.json shadowrocket_anytls_live.txt sub_live_base64.txt \
-                  clash_config.yaml flclash_config.yaml nodes_table.md
+                  clash_config.yaml flclash_config.yaml clash_verge_merge.yaml nodes_table.md
           if git diff --cached --quiet; then
             echo "changed=false" >> $GITHUB_OUTPUT
           else
