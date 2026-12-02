@@ -2,144 +2,144 @@
 prepend-proxies:
   - name: "美国D1"
     type: anytls
-    server: noded1.gykisjdcth.top
-    port: 10021
-    password: "a793fd45-2601-4fc5-abdf-e21cacd535ab"
+    server: 38.145.223.130
+    port: 10022
+    password: "ca5f0daa-7b10-4366-b332-d9913adc63a9"
     sni: "noded1.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国F1"
     type: anytls
-    server: noded6.gykisjdcth.top
-    port: 10021
-    password: "58c858c2-a605-40ae-b6ba-fb4ecf489584"
+    server: 23.224.250.51
+    port: 10022
+    password: "9eab8151-2f9a-4b97-98ea-eb912217154f"
     sni: "noded6.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国G1"
     type: anytls
-    server: noded7.gykisjdcth.top
-    port: 10021
-    password: "4eff85ad-9fc9-418c-bee5-a553283acfd9"
+    server: 185.173.225.34
+    port: 10022
+    password: "891393ae-008e-4a9b-bbe5-a78d5679f5d4"
     sni: "noded7.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国H1"
     type: anytls
-    server: noded12.gykisjdcth.top
-    port: 10021
-    password: "c860372d-8bd8-4117-b03d-84855f0cc3cf"
+    server: 185.173.225.66
+    port: 10022
+    password: "261063ba-0453-43f3-bf84-3fa71ca49dc2"
     sni: "noded12.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国D2"
     type: anytls
-    server: noded2.gykisjdcth.top
-    port: 10021
-    password: "8c661ef5-32fe-4d9b-8799-dbbe680da5e5"
+    server: 38.145.223.131
+    port: 10022
+    password: "7c0b0cda-ad33-4148-a942-439def4d1c53"
     sni: "noded2.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国G2"
     type: anytls
-    server: noded8.gykisjdcth.top
-    port: 10021
-    password: "6383f5c8-b553-4666-9e81-1ead917caff3"
+    server: 185.173.225.35
+    port: 10022
+    password: "b0686e89-379a-489b-bbe6-ba31f2073198"
     sni: "noded8.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国H2"
     type: anytls
-    server: noded13.gykisjdcth.top
-    port: 10021
-    password: "b035969d-7c10-48c4-a387-c7ca5853d8f4"
+    server: 185.173.225.67
+    port: 10022
+    password: "b244593b-4463-46c3-b880-57a4abff6f43"
     sni: "noded13.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国D3"
     type: anytls
-    server: noded3.gykisjdcth.top
-    port: 10021
-    password: "00f72cd1-2be2-430f-a4a6-cc481a634a3e"
+    server: 38.145.223.132
+    port: 10022
+    password: "36ee9437-d92e-4777-a831-53e3650a1e61"
     sni: "noded3.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国G3"
     type: anytls
-    server: noded9.gykisjdcth.top
-    port: 10021
-    password: "99dfa345-91b2-4281-ba4d-ab8881f61ceb"
+    server: 185.173.225.36
+    port: 10022
+    password: "217cc922-682b-4778-8997-929afd8a1701"
     sni: "noded9.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国H3"
     type: anytls
-    server: noded14.gykisjdcth.top
-    port: 10021
-    password: "88f3e31d-00a6-4447-af1e-a3f8a45d8dc3"
+    server: 185.173.225.68
+    port: 10022
+    password: "d0f6b946-3e3d-4212-8ba6-c643652f19ac"
     sni: "noded14.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国D4"
     type: anytls
-    server: noded4.gykisjdcth.top
-    port: 10021
-    password: "4701e7a1-5612-4f7f-a4fd-5c117c748db2"
+    server: 38.145.223.133
+    port: 10022
+    password: "84405d2d-0e6e-410c-be6d-c81c00f72c7d"
     sni: "noded4.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国G4"
     type: anytls
-    server: noded10.gykisjdcth.top
-    port: 10021
-    password: "e325189d-b263-4cfb-b662-a6a1c606209c"
+    server: 185.173.225.37
+    port: 10022
+    password: "9913857f-56c4-4bfd-81c6-702c45cb97ea"
     sni: "noded10.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国H4"
     type: anytls
-    server: noded15.gykisjdcth.top
-    port: 10021
-    password: "ad9acca4-4b69-4f24-a816-c30e1d906d0d"
+    server: 185.173.225.69
+    port: 10022
+    password: "c9c9bb3d-dd4d-44e1-ac35-51cabaa5cd1a"
     sni: "noded15.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国D5"
     type: anytls
-    server: noded5.gykisjdcth.top
-    port: 10021
-    password: "65811ac1-157c-4953-b834-787d66fd7a41"
+    server: 38.145.223.134
+    port: 10022
+    password: "ad9d86d0-531e-46f4-9579-fd194074eca3"
     sni: "noded5.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国G5"
     type: anytls
-    server: noded11.gykisjdcth.top
-    port: 10021
-    password: "7091317c-0e87-4506-856b-53ac5c3afe63"
+    server: 185.173.225.38
+    port: 10022
+    password: "cf5682bc-0f19-418f-b1b8-2c381caa4cbb"
     sni: "noded11.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
   - name: "美国H5"
     type: anytls
-    server: noded16.gykisjdcth.top
-    port: 10021
-    password: "2bc988f7-12ff-4c35-a681-9ac9772ac4e8"
+    server: 185.173.225.70
+    port: 10022
+    password: "7dfd10bd-e4c2-43d3-95b4-89d85053c692"
     sni: "noded16.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
