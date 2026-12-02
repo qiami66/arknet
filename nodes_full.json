@@ -43,7 +43,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded1.gykisjdcth.top",
-   "password": "836d9af8-d349-43b0-bac3-74e674d85cfa",
+   "password": "dda04cbb-b7e0-4e19-bcfe-f73e695283e2",
    "account": "ub0ohtkt8i",
    "alive": true
   },
@@ -57,7 +57,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded6.gykisjdcth.top",
-   "password": "426c3d92-90ef-4c9a-beeb-6e446f405618",
+   "password": "1cb8d16e-f8e6-4a11-8e38-fbcf8745213b",
    "account": "uzdc1lm0n6",
    "alive": true
   },
@@ -71,7 +71,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded7.gykisjdcth.top",
-   "password": "f8af874e-2700-46b1-adb5-b125971c505b",
+   "password": "fbe8caf0-e62b-401e-93a2-9d650d0ed4f6",
    "account": "uzdc1lm0n6",
    "alive": true
   },
@@ -85,7 +85,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded12.gykisjdcth.top",
-   "password": "0599db5e-81a9-4425-aa6d-6e5cf6612a71",
+   "password": "753ef3cd-0b27-4d47-87a8-1efca96011b6",
    "account": "uzdc1lm0n6",
    "alive": true
   },
@@ -99,7 +99,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded2.gykisjdcth.top",
-   "password": "632fe676-12db-485e-87db-cdc9b5f2a681",
+   "password": "4550b370-3f63-484e-a3f0-9d8178757023",
    "account": "uplie5c68bp",
    "alive": true
   },
@@ -113,7 +113,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded8.gykisjdcth.top",
-   "password": "0c2d2488-51e4-4284-9c2a-d66d162fbfd0",
+   "password": "ffa48154-3173-4862-8a32-4adcccec384a",
    "account": "uplie5c68bp",
    "alive": true
   },
@@ -127,7 +127,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded13.gykisjdcth.top",
-   "password": "15bf29fe-0c3b-4513-a87e-a2530f995088",
+   "password": "6d8ab7f0-f43a-4497-a08a-6e8a9d508cda",
    "account": "uplie5c68bp",
    "alive": true
   },
@@ -141,7 +141,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded3.gykisjdcth.top",
-   "password": "74c4ff67-bb78-4e1d-9a1c-9e80dbafab2c",
+   "password": "cffcdad2-2819-4f30-b4d3-5ec39345a422",
    "account": "u5gvtk9g50h",
    "alive": true
   },
@@ -155,7 +155,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded9.gykisjdcth.top",
-   "password": "ad275e8d-752d-4651-83a9-37672f682c09",
+   "password": "784fb06e-1297-4df1-9dd1-dd1d7ec68130",
    "account": "u5gvtk9g50h",
    "alive": true
   },
@@ -169,7 +169,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded14.gykisjdcth.top",
-   "password": "36c3b2ac-8bfc-4f1f-b7da-e23f49572808",
+   "password": "f9f24d64-b17f-4329-850e-dca7415828bd",
    "account": "u5gvtk9g50h",
    "alive": true
   },
@@ -183,7 +183,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded4.gykisjdcth.top",
-   "password": "bd4666fc-0a9b-406e-9ee3-90688c3d39a3",
+   "password": "4c02eff5-2273-4998-966f-0031e03386da",
    "account": "uje545yx4ip",
    "alive": true
   },
@@ -197,7 +197,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded10.gykisjdcth.top",
-   "password": "665e9ae9-ae5f-4fdf-84bf-078bcf516c1f",
+   "password": "7a2c121f-50d0-4450-b889-1264e3e7362d",
    "account": "uje545yx4ip",
    "alive": true
   },
@@ -211,7 +211,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded15.gykisjdcth.top",
-   "password": "7f672d22-ef8c-4dd2-b945-e1e1e694e8f3",
+   "password": "55101f5f-12a4-4a44-b3ce-accbe36a7d7f",
    "account": "uje545yx4ip",
    "alive": true
   },
@@ -225,7 +225,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded5.gykisjdcth.top",
-   "password": "ce8c9614-75ad-4f73-9ce6-c24832229d91",
+   "password": "8c945907-6076-4920-9312-49c38e7007c6",
    "account": "uo60tny1bg",
    "alive": true
   },
@@ -239,7 +239,7 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded11.gykisjdcth.top",
-   "password": "f6900265-e9ff-472a-849b-bd410b42d12a",
+   "password": "a85c5178-0e97-4bf0-8e1f-67626477b526",
    "account": "uo60tny1bg",
    "alive": true
   },
@@ -253,27 +253,27 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded16.gykisjdcth.top",
-   "password": "20f9bd0f-5260-4857-acf0-49d6db7001bc",
+   "password": "b80c0a59-c375-451f-9fab-05b32f2f24c4",
    "account": "uo60tny1bg",
    "alive": true
   }
  ],
  "live_uris": [
-  "anytls://836d9af8-d349-43b0-bac3-74e674d85cfa@38.145.223.130:10022/?sni=noded1.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDD1",
-  "anytls://426c3d92-90ef-4c9a-beeb-6e446f405618@23.224.250.51:10022/?sni=noded6.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDF1",
-  "anytls://f8af874e-2700-46b1-adb5-b125971c505b@185.173.225.34:10022/?sni=noded7.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG1",
-  "anytls://0599db5e-81a9-4425-aa6d-6e5cf6612a71@185.173.225.66:10022/?sni=noded12.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH1",
-  "anytls://632fe676-12db-485e-87db-cdc9b5f2a681@38.145.223.131:10022/?sni=noded2.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDD2",
-  "anytls://0c2d2488-51e4-4284-9c2a-d66d162fbfd0@185.173.225.35:10022/?sni=noded8.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG2",
-  "anytls://15bf29fe-0c3b-4513-a87e-a2530f995088@185.173.225.67:10022/?sni=noded13.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH2",
-  "anytls://74c4ff67-bb78-4e1d-9a1c-9e80dbafab2c@38.145.223.132:10022/?sni=noded3.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDD3",
-  "anytls://ad275e8d-752d-4651-83a9-37672f682c09@185.173.225.36:10022/?sni=noded9.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG3",
-  "anytls://36c3b2ac-8bfc-4f1f-b7da-e23f49572808@185.173.225.68:10022/?sni=noded14.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH3",
-  "anytls://bd4666fc-0a9b-406e-9ee3-90688c3d39a3@38.145.223.133:10022/?sni=noded4.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDD4",
-  "anytls://665e9ae9-ae5f-4fdf-84bf-078bcf516c1f@185.173.225.37:10022/?sni=noded10.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG4",
-  "anytls://7f672d22-ef8c-4dd2-b945-e1e1e694e8f3@185.173.225.69:10022/?sni=noded15.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH4",
-  "anytls://ce8c9614-75ad-4f73-9ce6-c24832229d91@38.145.223.134:10022/?sni=noded5.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDD5",
-  "anytls://f6900265-e9ff-472a-849b-bd410b42d12a@185.173.225.38:10022/?sni=noded11.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG5",
-  "anytls://20f9bd0f-5260-4857-acf0-49d6db7001bc@185.173.225.70:10022/?sni=noded16.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH5"
+  "anytls://dda04cbb-b7e0-4e19-bcfe-f73e695283e2@38.145.223.130:10022/?sni=noded1.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDD1",
+  "anytls://1cb8d16e-f8e6-4a11-8e38-fbcf8745213b@23.224.250.51:10022/?sni=noded6.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDF1",
+  "anytls://fbe8caf0-e62b-401e-93a2-9d650d0ed4f6@185.173.225.34:10022/?sni=noded7.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG1",
+  "anytls://753ef3cd-0b27-4d47-87a8-1efca96011b6@185.173.225.66:10022/?sni=noded12.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH1",
+  "anytls://4550b370-3f63-484e-a3f0-9d8178757023@38.145.223.131:10022/?sni=noded2.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDD2",
+  "anytls://ffa48154-3173-4862-8a32-4adcccec384a@185.173.225.35:10022/?sni=noded8.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG2",
+  "anytls://6d8ab7f0-f43a-4497-a08a-6e8a9d508cda@185.173.225.67:10022/?sni=noded13.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH2",
+  "anytls://cffcdad2-2819-4f30-b4d3-5ec39345a422@38.145.223.132:10022/?sni=noded3.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDD3",
+  "anytls://784fb06e-1297-4df1-9dd1-dd1d7ec68130@185.173.225.36:10022/?sni=noded9.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG3",
+  "anytls://f9f24d64-b17f-4329-850e-dca7415828bd@185.173.225.68:10022/?sni=noded14.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH3",
+  "anytls://4c02eff5-2273-4998-966f-0031e03386da@38.145.223.133:10022/?sni=noded4.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDD4",
+  "anytls://7a2c121f-50d0-4450-b889-1264e3e7362d@185.173.225.37:10022/?sni=noded10.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG4",
+  "anytls://55101f5f-12a4-4a44-b3ce-accbe36a7d7f@185.173.225.69:10022/?sni=noded15.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH4",
+  "anytls://8c945907-6076-4920-9312-49c38e7007c6@38.145.223.134:10022/?sni=noded5.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDD5",
+  "anytls://a85c5178-0e97-4bf0-8e1f-67626477b526@185.173.225.38:10022/?sni=noded11.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG5",
+  "anytls://b80c0a59-c375-451f-9fab-05b32f2f24c4@185.173.225.70:10022/?sni=noded16.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH5"
  ]
 }
