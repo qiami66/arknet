@@ -2,8 +2,10 @@ name: arknet refresh
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
+  repository_dispatch:
+    types: [arknet-refresh]
 
 permissions:
   contents: write
