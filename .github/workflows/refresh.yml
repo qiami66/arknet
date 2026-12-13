@@ -40,11 +40,14 @@ jobs:
           db = json.loads(pathlib.Path('nodes_full.json').read_text(encoding='utf-8'))
           ok = 0
           for n in db['nodes']:
-              try:
-                  if anytls_probe.probe(n['ingress'], n['port'], n['sni'] or n['ingress'], n['password'], timeout=6)[0]:
-                      ok += 1
-              except Exception:
-                  pass
+              # 探两次再判死，避免 runner 网络抖动把一条误判成掉线而白刷一轮凭据
+              for _ in range(2):
+                  try:
+                      if anytls_probe.probe(n['ingress'], n['port'], n['sni'] or n['ingress'], n['password'], timeout=6)[0]:
+                          ok += 1
+                          break
+                  except Exception:
+                      pass
           print(ok)
           PY
           )
