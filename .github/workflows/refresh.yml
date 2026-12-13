@@ -52,12 +52,12 @@ jobs:
           echo "count=$ALIVE" >> $GITHUB_OUTPUT
 
       - name: 刷新线路
-        if: fromJSON(steps.alive.outputs.count) < 12
+        if: fromJSON(steps.alive.outputs.count) < 16
         run: python refresh_all.py
 
       - name: 凭据还够用，跳过重签
-        if: fromJSON(steps.alive.outputs.count) >= 12
-        run: echo "存活 ${{ steps.alive.outputs.count }}/16，够用，这次不重签"
+        if: fromJSON(steps.alive.outputs.count) == 16
+        run: echo "16/16 全在线，这次不重签"
 
 
       - name: 提交结果
