@@ -45,6 +45,10 @@ jobs:
             echo "changed=false" >> $GITHUB_OUTPUT
           else
             git commit -m "refresh $(date -u '+%Y-%m-%d %H:%M UTC')"
-            git push
-            echo "changed=true" >> $GITHUB_OUTPUT
+            if git push; then
+              echo "changed=true" >> $GITHUB_OUTPUT
+            else
+              echo "::warning::push 被拒 —— 另一个任务已经推过最新数据，本次跳过"
+              echo "changed=false" >> $GITHUB_OUTPUT
+            fi
           fi
