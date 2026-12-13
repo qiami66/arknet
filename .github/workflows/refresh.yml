@@ -30,8 +30,34 @@ jobs:
           ACC: ${{ secrets.ACCOUNTS_JSON }}
         run: python -c "import os,pathlib; pathlib.Path('accounts.json').write_text(os.environ['ACC'],encoding='utf-8')"
 
+      - name: 检查现有凭据
+        id: alive
+        run: |
+          ALIVE=$(python - <<'PY'
+          import json, pathlib, sys
+          sys.path.insert(0, '.')
+          import anytls_probe
+          db = json.loads(pathlib.Path('nodes_full.json').read_text(encoding='utf-8'))
+          ok = 0
+          for n in db['nodes']:
+              try:
+                  if anytls_probe.probe(n['ingress'], n['port'], n['sni'] or n['ingress'], n['password'], timeout=6)[0]:
+                      ok += 1
+              except Exception:
+                  pass
+          print(ok)
+          PY
+          )
+          echo "现有凭据存活 $ALIVE / 16"
+          echo "count=$ALIVE" >> $GITHUB_OUTPUT
+
       - name: 刷新线路
+        if: fromJSON(steps.alive.outputs.count) < 12
         run: python refresh_all.py
+
+      - name: 凭据还够用，跳过重签
+        if: fromJSON(steps.alive.outputs.count) >= 12
+        run: echo "存活 ${{ steps.alive.outputs.count }}/16，够用，这次不重签"
 
 
       - name: 提交结果
