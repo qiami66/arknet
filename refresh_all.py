@@ -159,7 +159,8 @@ def verge_merge(nodes):
 
 
 def write_outputs(db):
-    live = [n for n in db['nodes'] if n.get('alive') and n.get('password')]
+    # hidden=True 的节点不进出订阅：国内宽带握手超时/龟速的几条放进去只会拖死客户端
+    live = [n for n in db['nodes'] if n.get('alive') and n.get('password') and not n.get('hidden')]
     uris = [uri(n) for n in live]
     blob = ('\n'.join(uris) + '\n') if uris else ''
     (OUT / 'shadowrocket_anytls_live.txt').write_text(blob, encoding='utf-8')

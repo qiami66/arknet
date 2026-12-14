@@ -1,23 +1,5 @@
 # Clash Verge 全局扩展覆写配置（Merge）
 prepend-proxies:
-  - name: "美国D1"
-    type: anytls
-    server: 38.145.223.130
-    port: 10022
-    password: "0df4c661-a0de-4962-b587-005860ba0f3d"
-    sni: "noded1.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
-  - name: "美国F1"
-    type: anytls
-    server: 23.224.250.51
-    port: 10022
-    password: "9dae4072-6f91-4566-a43e-3bd6ea8846fe"
-    sni: "noded6.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
   - name: "美国G1"
     type: anytls
     server: 185.173.225.34
@@ -33,15 +15,6 @@ prepend-proxies:
     port: 10022
     password: "4fd1023a-2e5d-4034-b55f-851c27390b4e"
     sni: "noded12.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
-  - name: "美国D2"
-    type: anytls
-    server: 38.145.223.131
-    port: 10022
-    password: "17ecfbf7-40f7-4810-9288-c401d21a9db7"
-    sni: "noded2.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
@@ -63,15 +36,6 @@ prepend-proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
-  - name: "美国D3"
-    type: anytls
-    server: 38.145.223.132
-    port: 10022
-    password: "5c769591-2ff7-42cf-9d2d-2e0cc6eb894c"
-    sni: "noded3.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
   - name: "美国G3"
     type: anytls
     server: 185.173.225.36
@@ -90,15 +54,6 @@ prepend-proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
-  - name: "美国D4"
-    type: anytls
-    server: 38.145.223.133
-    port: 10022
-    password: "9f087564-f000-4720-ba01-d1d86b25a83a"
-    sni: "noded4.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
   - name: "美国G4"
     type: anytls
     server: 185.173.225.37
@@ -114,15 +69,6 @@ prepend-proxies:
     port: 10022
     password: "6cb92895-7285-4c3f-8a94-5765627c4bd7"
     sni: "noded15.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
-  - name: "美国D5"
-    type: anytls
-    server: 38.145.223.134
-    port: 10022
-    password: "072a108b-27df-4ada-bbed-ddbf5ddc7df8"
-    sni: "noded5.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
@@ -149,20 +95,14 @@ prepend-proxy-groups:
   - name: "ARK 线路"
     type: select
     proxies:
-      - "美国D1"
-      - "美国F1"
       - "美国G1"
       - "美国H1"
-      - "美国D2"
       - "美国G2"
       - "美国H2"
-      - "美国D3"
       - "美国G3"
       - "美国H3"
-      - "美国D4"
       - "美国G4"
       - "美国H4"
-      - "美国D5"
       - "美国G5"
       - "美国H5"
       - DIRECT
