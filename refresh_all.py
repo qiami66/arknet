@@ -95,11 +95,16 @@ def clash_yaml(nodes):
          'external-controller: 127.0.0.1:9090', '', 'proxies:']
     for n in nodes:
         L += proxy_block(n)
-    L += ['', 'proxy-groups:', '  - name: "PROXY"', '    type: select', '    proxies:', '      - "自动选择"']
+    L += ['', 'proxy-groups:', '  - name: "PROXY"', '    type: select', '    proxies:', '      - "负载均衡"', '      - "自动选择"']
     L += ['      - %s' % q(n['name']) for n in nodes]
     L += ['  - name: "自动选择"', '    type: url-test',
           '    url: "http://www.gstatic.com/generate_204"', '    interval: 300',
           '    tolerance: 50', '    lazy: false', '    proxies:']
+    L += ['      - %s' % q(n['name']) for n in nodes]
+    # 单连接被限在 ~0.15MB/s，多连接轮询到不同节点能把总吞吐拉到 ~0.5MB/s
+    L += ['  - name: "负载均衡"', '    type: load-balance', '    strategy: round-robin',
+          '    url: "http://www.gstatic.com/generate_204"', '    interval: 300',
+          '    lazy: false', '    proxies:']
     L += ['      - %s' % q(n['name']) for n in nodes]
     L += ['', 'rules:',
           '  - DOMAIN-SUFFIX,local,DIRECT',
@@ -120,11 +125,15 @@ def flclash_yaml(nodes):
          '  fallback:', '    - 8.8.8.8', '    - 1.1.1.1', '', 'proxies:']
     for n in nodes:
         L += proxy_block(n)
-    L += ['', 'proxy-groups:', '  - name: "PROXY"', '    type: select', '    proxies:', '      - "自动选择"']
+    L += ['', 'proxy-groups:', '  - name: "PROXY"', '    type: select', '    proxies:', '      - "负载均衡"', '      - "自动选择"']
     L += ['      - %s' % q(n['name']) for n in nodes]
     L += ['  - name: "自动选择"', '    type: url-test',
           '    url: "http://www.gstatic.com/generate_204"', '    interval: 300',
           '    tolerance: 50', '    lazy: false', '    proxies:']
+    L += ['      - %s' % q(n['name']) for n in nodes]
+    L += ['  - name: "负载均衡"', '    type: load-balance', '    strategy: round-robin',
+          '    url: "http://www.gstatic.com/generate_204"', '    interval: 300',
+          '    lazy: false', '    proxies:']
     L += ['      - %s' % q(n['name']) for n in nodes]
     L += ['  - name: "全球直连"', '    type: select', '    proxies:', '      - DIRECT', '      - "PROXY"']
     L += ['', 'rules:',
