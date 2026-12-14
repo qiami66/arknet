@@ -11,7 +11,12 @@ sys.path.insert(0, str(HERE))
 import client
 import anytls_probe
 
-API = 'https://zz11.qjfifnbotx.top:14215'
+APIS = [
+    'https://app-api.axjsq02.cc',          # 1.0.10 新版首选
+    'https://app-007.axjsq02.cc',
+    'https://app-api.jiweriiowe.xyz',
+    'https://zz11.qjfifnbotx.top:14215',   # 老域名，兜底
+]
 DB_PATH = HERE / 'nodes_full.json'
 ACC_PATH = HERE / 'accounts.json'
 OUT = HERE  # 生成物就放在同一目录（服务读这里）
@@ -19,6 +24,21 @@ OUT = HERE  # 生成物就放在同一目录（服务读这里）
 
 def nd():
     return ''.join(random.choice('0123456789abcdef') for _ in range(32))
+
+
+def call(path, method='GET', body=None, token=None, device_id=None):
+    """逐个域名试，谁通算谁的。"""
+    last = (None, None)
+    for base in APIS:
+        try:
+            st, t = client.call(base, path, method, body, token=token, device_id=device_id)
+        except Exception as e:
+            last = (None, repr(e))
+            continue
+        if st == 200 and t and t.lstrip().startswith('{'):
+            return st, t
+        last = (st, t)
+    return last
 
 
 def retry(fn, tries=3, delay=1.5):
@@ -36,8 +56,8 @@ def retry(fn, tries=3, delay=1.5):
 
 def login(email, pw):
     def once():
-        st, t = client.call(API, '/api/v1/auth/login', 'POST',
-                            {'identifier': email, 'password': pw}, device_id=nd())
+        st, t = call('/api/v1/auth/login', 'POST',
+                     {'identifier': email, 'password': pw}, device_id=nd())
         if st != 200:
             raise RuntimeError('login %s: %s' % (st, t[:120]))
         return json.loads(t)['data']['token']
@@ -49,11 +69,22 @@ def login(email, pw):
 
 def mint(tok, node_id):
     def once():
-        st, t = client.call(API, '/api/v1/nodes/connect', 'POST', {'nodeId': node_id}, token=tok)
+        st, t = call('/api/v1/nodes/connect', 'POST', {'nodeId': node_id}, token=tok)
         if st != 200:
             raise RuntimeError('connect %s: %s' % (st, t[:140]))
         return json.loads(t)['data']
     return retry(once)
+
+
+def fetch_nodes(tok):
+    """新版接口：GET /api/v1/nodes?nodeType=free 返回全部分组节点。"""
+    st, t = call('/api/v1/nodes?nodeType=free', token=tok)
+    if st != 200:
+        return []
+    out = []
+    for g in (json.loads(t).get('data') or {}).get('groups') or []:
+        out.extend(g.get('nodes') or [])
+    return out
 
 
 def probe_retry(host, port, sni, pw):
@@ -67,8 +98,9 @@ def uri(n):
     # 用 IP 直连，SNI 仍填域名：客户端不需要解析域名，绕开 DNS 污染/故障
     host = n.get('publicIp') or n['ingress']
     q = urllib.parse.urlencode({'sni': n['sni'] or n['ingress'], 'insecure': '0'}, safe='')
-    return 'anytls://%s@%s:%s/?%s#%s' % (n['password'], host, n['port'], q,
-                                         urllib.parse.quote(n['name']))
+    scheme = 'hysteria2' if n.get('proto') == 'hysteria2' else 'anytls'
+    return '%s://%s@%s:%s/?%s#%s' % (scheme, n['password'], host, n['port'], q,
+                                     urllib.parse.quote(n['name']))
 
 
 def q(s):
@@ -76,6 +108,17 @@ def q(s):
 
 
 def proxy_block(n, indent='  '):
+    if n.get('proto') == 'hysteria2':
+        return [
+            '%s- name: %s' % (indent, q(n['name'])),
+            '%s  type: hysteria2' % indent,
+            '%s  server: %s' % (indent, n.get('publicIp') or n['ingress']),
+            '%s  port: %s' % (indent, n['port']),
+            '%s  password: %s' % (indent, q(n['password'])),
+            '%s  sni: %s' % (indent, q(n['sni'])),
+            '%s  skip-cert-verify: false' % indent,
+            '%s  udp: true' % indent,
+        ]
     return [
         '%s- name: %s' % (indent, q(n['name'])),
         '%s  type: anytls' % indent,
@@ -192,6 +235,10 @@ def cmd_check():
         if not n.get('password'):
             n['alive'] = False
             continue
+        if n.get('proto') == 'hysteria2':
+            n['alive'] = True
+            print('%-8s hysteria2（探针不适用，跳过）' % n['name'])
+            continue
         ok = probe_retry(n['ingress'], n['port'], n['sni'] or n['ingress'], n['password'])
         n['alive'] = ok
         print('%-8s %s' % (n['name'], 'ALIVE' if ok else 'dead'))
@@ -209,6 +256,28 @@ def cmd_refresh(only=None):
         if '@' in acc:
             n['account'] = acc.split('@')[0]
 
+    # 新版接口能直接列出全部节点，发现新的就自动加进来（第一次登录拿 token）
+    try:
+        tok0, _ = login(accs[0]['email'], accs[0]['password'])
+        if tok0:
+            listed = fetch_nodes(tok0)
+            known = {x['nodeId'] for x in db['nodes']}
+            fresh = [a for a in listed if a.get('nodeId') and a['nodeId'] not in known]
+            for a in fresh:
+                db['nodes'].append({
+                    'idx': max([x['idx'] for x in db['nodes']] or [0]) + 1,
+                    'name': a.get('name'), 'nodeId': a.get('nodeId'),
+                    'ingress': a.get('ingress'), 'publicIp': a.get('publicIp'),
+                    'port': 0, 'proto': '', 'security': 'tls',
+                    'sni': a.get('ingress'), 'password': '',
+                    'account': accs[0]['label'], 'alive': False,
+                })
+                print('新发现节点: %s (%s)' % (a.get('name'), a.get('nodeId')))
+            if fresh:
+                print('节点数 %d -> %d' % (len(db['nodes']) - len(fresh), len(db['nodes'])))
+    except Exception as e:
+        print('节点列表同步失败（忽略）: %s' % e)
+
     for acc in accs:
         mine = [n for n in db['nodes'] if n.get('account') == acc['label'] and n.get('nodeId')]
         if not mine:
@@ -224,8 +293,10 @@ def cmd_refresh(only=None):
             except Exception as e:
                 print('  %-8s %s' % (n['name'], e))
                 continue
-            probe_ok = probe_retry(c['ingress'], c['listenPort'],
-                                   c['tlsServerName'] or c['ingress'], c['password'])
+            probe_ok = True
+            if c.get('proto') != 'hysteria2':
+                probe_ok = probe_retry(c['ingress'], c['listenPort'],
+                                       c['tlsServerName'] or c['ingress'], c['password'])
             # 凭据由服务端签发即视为有效；probe 只做诊断，抖动不影响订阅
             n.update({'port': c['listenPort'], 'sni': c['tlsServerName'], 'password': c['password'],
                       'proto': c['proto'], 'security': c['security'], 'alive': True,

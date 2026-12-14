@@ -33,13 +33,17 @@ jobs:
       - name: 检查现有凭据
         id: alive
         run: |
-          ALIVE=$(python - <<'PY'
+          OUT=$(python - <<'PY'
           import json, pathlib, sys
           sys.path.insert(0, '.')
           import anytls_probe
           db = json.loads(pathlib.Path('nodes_full.json').read_text(encoding='utf-8'))
           ok = 0
           for n in db['nodes']:
+              if n.get('proto') == 'hysteria2':
+                  # hysteria2 不是 AnyTLS，探针不适用，按有效计
+                  ok += 1
+                  continue
               # 探两次再判死，避免 runner 网络抖动把一条误判成掉线而白刷一轮凭据
               for _ in range(2):
                   try:
@@ -48,19 +52,22 @@ jobs:
                           break
                   except Exception:
                       pass
-          print(ok)
+          print(ok, len(db['nodes']))
           PY
           )
-          echo "现有凭据存活 $ALIVE / 16"
+          ALIVE=$(echo "$OUT" | cut -d' ' -f1)
+          TOTAL=$(echo "$OUT" | cut -d' ' -f2)
+          echo "现有凭据存活 $ALIVE / $TOTAL"
           echo "count=$ALIVE" >> $GITHUB_OUTPUT
+          echo "total=$TOTAL" >> $GITHUB_OUTPUT
 
       - name: 刷新线路
-        if: fromJSON(steps.alive.outputs.count) < 16
+        if: fromJSON(steps.alive.outputs.count) < fromJSON(steps.alive.outputs.total)
         run: python refresh_all.py
 
       - name: 凭据还够用，跳过重签
-        if: fromJSON(steps.alive.outputs.count) == 16
-        run: echo "16/16 全在线，这次不重签"
+        if: fromJSON(steps.alive.outputs.count) == fromJSON(steps.alive.outputs.total)
+        run: echo "${{ steps.alive.outputs.total }}/${{ steps.alive.outputs.total }} 全在线，这次不重签"
 
 
       - name: 提交结果

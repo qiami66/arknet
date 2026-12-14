@@ -1,4 +1,4 @@
-# 10 条 AnyTLS 线路 - mihomo >= v1.18.6
+# 11 条 AnyTLS 线路 - mihomo >= v1.18.6
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -97,6 +97,14 @@ proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
+  - name: "美国G6"
+    type: hysteria2
+    server: 185.173.225.38
+    port: 10023
+    password: "2f91a503-c54c-47c1-b6d6-5c875bb59e01"
+    sni: "noded11.gykisjdcth.top"
+    skip-cert-verify: false
+    udp: true
 
 proxy-groups:
   - name: "PROXY"
@@ -114,6 +122,7 @@ proxy-groups:
       - "美国H4"
       - "美国G5"
       - "美国H5"
+      - "美国G6"
   - name: "自动选择"
     type: url-test
     url: "http://www.gstatic.com/generate_204"
@@ -131,6 +140,7 @@ proxy-groups:
       - "美国H4"
       - "美国G5"
       - "美国H5"
+      - "美国G6"
   - name: "负载均衡"
     type: load-balance
     strategy: round-robin
@@ -148,6 +158,7 @@ proxy-groups:
       - "美国H4"
       - "美国G5"
       - "美国H5"
+      - "美国G6"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT

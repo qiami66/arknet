@@ -90,6 +90,14 @@ prepend-proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
+  - name: "美国G6"
+    type: hysteria2
+    server: 185.173.225.38
+    port: 10023
+    password: "2f91a503-c54c-47c1-b6d6-5c875bb59e01"
+    sni: "noded11.gykisjdcth.top"
+    skip-cert-verify: false
+    udp: true
 
 prepend-proxy-groups:
   - name: "ARK 线路"
@@ -105,4 +113,5 @@ prepend-proxy-groups:
       - "美国H4"
       - "美国G5"
       - "美国H5"
+      - "美国G6"
       - DIRECT
