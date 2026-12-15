@@ -138,7 +138,7 @@ def clash_yaml(nodes):
          'external-controller: 127.0.0.1:9090', '', 'proxies:']
     for n in nodes:
         L += proxy_block(n)
-    L += ['', 'proxy-groups:', '  - name: "PROXY"', '    type: select', '    proxies:', '      - "负载均衡"', '      - "自动选择"']
+    L += ['', 'proxy-groups:', '  - name: "PROXY"', '    type: select', '    proxies:', '      - "自动选择"', '      - "负载均衡"']
     L += ['      - %s' % q(n['name']) for n in nodes]
     L += ['  - name: "自动选择"', '    type: url-test',
           '    url: "http://www.gstatic.com/generate_204"', '    interval: 300',
@@ -168,7 +168,7 @@ def flclash_yaml(nodes):
          '  fallback:', '    - 8.8.8.8', '    - 1.1.1.1', '', 'proxies:']
     for n in nodes:
         L += proxy_block(n)
-    L += ['', 'proxy-groups:', '  - name: "PROXY"', '    type: select', '    proxies:', '      - "负载均衡"', '      - "自动选择"']
+    L += ['', 'proxy-groups:', '  - name: "PROXY"', '    type: select', '    proxies:', '      - "自动选择"', '      - "负载均衡"']
     L += ['      - %s' % q(n['name']) for n in nodes]
     L += ['  - name: "自动选择"', '    type: url-test',
           '    url: "http://www.gstatic.com/generate_204"', '    interval: 300',

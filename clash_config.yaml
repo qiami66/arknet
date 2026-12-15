@@ -110,8 +110,8 @@ proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - "负载均衡"
       - "自动选择"
+      - "负载均衡"
       - "美国G1"
       - "美国H1"
       - "美国G2"
