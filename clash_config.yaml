@@ -11,7 +11,7 @@ proxies:
     type: anytls
     server: 185.173.225.34
     port: 10022
-    password: "81a48553-0112-4da2-b34f-f484b710da9b"
+    password: "0962e964-5592-4a76-9566-06020669d901"
     sni: "noded7.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -20,7 +20,7 @@ proxies:
     type: anytls
     server: 185.173.225.66
     port: 10022
-    password: "acb9194c-a995-4185-949c-fb1f23167166"
+    password: "a97d7928-3e19-494b-b83f-5979385ba274"
     sni: "noded12.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -29,7 +29,7 @@ proxies:
     type: anytls
     server: 185.173.225.35
     port: 10022
-    password: "cc70824a-1e12-4dcf-9dce-de2f8c96d2a1"
+    password: "438f60a5-2697-413f-a838-9a56b4059642"
     sni: "noded8.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -38,7 +38,7 @@ proxies:
     type: anytls
     server: 185.173.225.67
     port: 10022
-    password: "d6623f10-db6b-4bf3-9cba-4aaa12df06a5"
+    password: "92d54f25-58de-43d7-8464-244ec76f81b7"
     sni: "noded13.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -47,7 +47,7 @@ proxies:
     type: anytls
     server: 185.173.225.36
     port: 10022
-    password: "23cc07c7-fbcf-45a6-9bd3-b9c9dad7ddcd"
+    password: "f731e6bf-d08c-49a5-a323-fb7889ae7ddc"
     sni: "noded9.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -56,7 +56,7 @@ proxies:
     type: anytls
     server: 185.173.225.68
     port: 10022
-    password: "05cf6fdd-32ac-4cbf-9d3a-88ad68dc9929"
+    password: "4d90c6ab-66fa-40a9-9a3d-148dbf3d947e"
     sni: "noded14.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -65,7 +65,7 @@ proxies:
     type: anytls
     server: 185.173.225.37
     port: 10022
-    password: "3930b9ac-0ad0-40b3-8a5d-aaaa23f8c83f"
+    password: "619812f5-1b19-42cc-b079-b23300748a7a"
     sni: "noded10.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -74,7 +74,7 @@ proxies:
     type: anytls
     server: 185.173.225.69
     port: 10022
-    password: "b4a2c3c7-c095-4281-92ff-39603a7793b8"
+    password: "e54059a1-d2be-4855-a180-84b0facdb819"
     sni: "noded15.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -92,7 +92,7 @@ proxies:
     type: anytls
     server: 185.173.225.70
     port: 10022
-    password: "4c4fcef3-46bd-4f0c-b6ee-0e884ee01574"
+    password: "a181693f-d183-444d-8526-6304f75871de"
     sni: "noded16.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
