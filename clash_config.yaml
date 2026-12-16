@@ -29,7 +29,7 @@ proxies:
     type: anytls
     server: 185.173.225.35
     port: 10022
-    password: "c310385c-801a-4479-8a55-cc37c560a458"
+    password: "954e8a7a-82db-4bd7-b1c2-1c68fad3d363"
     sni: "noded8.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
