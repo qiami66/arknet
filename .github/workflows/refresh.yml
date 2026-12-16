@@ -34,40 +34,50 @@ jobs:
         id: alive
         run: |
           OUT=$(python - <<'PY'
-          import json, pathlib, sys
+          import json, pathlib, sys, time
           sys.path.insert(0, '.')
           import anytls_probe
           db = json.loads(pathlib.Path('nodes_full.json').read_text(encoding='utf-8'))
+          COOLDOWN = 7200  # 同一节点重签后 2 小时内不再因为探活失败反复重签
+          vis = [n for n in db['nodes'] if not n.get('hidden')]
           ok = 0
-          for n in db['nodes']:
+          dead = []
+          todo = []
+          for n in vis:
               if n.get('proto') == 'hysteria2':
-                  # hysteria2 不是 AnyTLS，探针不适用，按有效计
+                  # hysteria2 探针不适用，按有效计
                   ok += 1
                   continue
-              # 探两次再判死，避免 runner 网络抖动把一条误判成掉线而白刷一轮凭据
+              good = False
               for _ in range(2):
                   try:
                       if anytls_probe.probe(n['ingress'], n['port'], n['sni'] or n['ingress'], n['password'], timeout=6)[0]:
-                          ok += 1
+                          good = True
                           break
                   except Exception:
                       pass
-          print(ok, len(db['nodes']))
+              if good:
+                  ok += 1
+              else:
+                  dead.append(n['name'])
+                  if time.time() - int(n.get('minted_at') or 0) > COOLDOWN:
+                      todo.append(n['name'])
+          print('count=%d' % ok)
+          print('total=%d' % len(vis))
+          print('dead=%s' % ','.join(dead))
+          print('refresh=%s' % ','.join(todo))
           PY
           )
-          ALIVE=$(echo "$OUT" | cut -d' ' -f1)
-          TOTAL=$(echo "$OUT" | cut -d' ' -f2)
-          echo "现有凭据存活 $ALIVE / $TOTAL"
-          echo "count=$ALIVE" >> $GITHUB_OUTPUT
-          echo "total=$TOTAL" >> $GITHUB_OUTPUT
+          printf '%s\n' "$OUT" >> "$GITHUB_OUTPUT"
+          echo "$OUT"
 
-      - name: 刷新线路
-        if: fromJSON(steps.alive.outputs.count) < fromJSON(steps.alive.outputs.total)
-        run: python refresh_all.py
+      - name: 只重签掉线的节点
+        if: steps.alive.outputs.refresh != ''
+        run: python refresh_all.py --names "${{ steps.alive.outputs.refresh }}"
 
-      - name: 凭据还够用，跳过重签
-        if: fromJSON(steps.alive.outputs.count) == fromJSON(steps.alive.outputs.total)
-        run: echo "${{ steps.alive.outputs.total }}/${{ steps.alive.outputs.total }} 全在线，这次不重签"
+      - name: 没有需要重签的节点
+        if: steps.alive.outputs.refresh == ''
+        run: echo "没有需要重签的节点，这次不动凭据"
 
 
       - name: 提交结果

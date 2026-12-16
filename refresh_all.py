@@ -246,11 +246,12 @@ def cmd_check():
     print('\n在线 %d/%d' % (len(live), len(db['nodes'])))
 
 
-def cmd_refresh(only=None):
+def cmd_refresh(only=None, names=None):
     db = json.loads(DB_PATH.read_text(encoding='utf-8'))
     accs = json.loads(ACC_PATH.read_text(encoding='utf-8'))['accounts']
     if only:
         accs = [a for a in accs if a['label'] == only]
+    want = set(names) if names else None
     for n in db['nodes']:
         acc = n.get('account') or ''
         if '@' in acc:
@@ -279,7 +280,8 @@ def cmd_refresh(only=None):
         print('节点列表同步失败（忽略）: %s' % e)
 
     for acc in accs:
-        mine = [n for n in db['nodes'] if n.get('account') == acc['label'] and n.get('nodeId')]
+        mine = [n for n in db['nodes'] if n.get('account') == acc['label'] and n.get('nodeId')
+                and (want is None or n['name'] in want)]
         if not mine:
             continue
         print('== %s (%d 条) ==' % (acc['label'], len(mine)))
@@ -300,6 +302,7 @@ def cmd_refresh(only=None):
             # 凭据由服务端签发即视为有效；probe 只做诊断，抖动不影响订阅
             n.update({'port': c['listenPort'], 'sni': c['tlsServerName'], 'password': c['password'],
                       'proto': c['proto'], 'security': c['security'], 'alive': True,
+                      'minted_at': int(time.time()),
                       'ingress': c.get('ingress') or n['ingress'],
                       'publicIp': c.get('publicIp') or n.get('publicIp')})
             print('  %-8s port=%s 已签发%s' % (n['name'], c['listenPort'],
@@ -319,5 +322,7 @@ if __name__ == '__main__':
         cmd_check()
     elif arg == '--account':
         cmd_refresh(only=sys.argv[2] if len(sys.argv) > 2 else None)
+    elif arg == '--names':
+        cmd_refresh(names=[x.strip() for x in sys.argv[2].split(',') if x.strip()])
     else:
         cmd_refresh()
