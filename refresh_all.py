@@ -294,6 +294,10 @@ def cmd_refresh(only=None, names=None):
                 c = mint(tok, n['nodeId'])
             except Exception as e:
                 print('  %-8s %s' % (n['name'], e))
+                if '节点已离线' in str(e):
+                    # 服务端确认节点离线：从订阅里摘掉，探活恢复前不再重签
+                    n['offline'] = True
+                    n['alive'] = False
                 continue
             probe_ok = True
             if c.get('proto') != 'hysteria2':

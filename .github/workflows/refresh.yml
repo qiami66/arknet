@@ -37,12 +37,14 @@ jobs:
           import json, pathlib, sys, time
           sys.path.insert(0, '.')
           import anytls_probe
+          import refresh_all
           db = json.loads(pathlib.Path('nodes_full.json').read_text(encoding='utf-8'))
           COOLDOWN = 7200  # 同一节点重签后 2 小时内不再因为探活失败反复重签
           vis = [n for n in db['nodes'] if not n.get('hidden')]
           ok = 0
           dead = []
           todo = []
+          changed = False
           for n in vis:
               if n.get('proto') == 'hysteria2':
                   # hysteria2 探针不适用，按有效计
@@ -56,12 +58,22 @@ jobs:
                           break
                   except Exception:
                       pass
+              if bool(n.get('alive')) != good:
+                  n['alive'] = good
+                  changed = True
               if good:
                   ok += 1
+                  if n.get('offline'):
+                      n.pop('offline', None)
+                      changed = True
               else:
                   dead.append(n['name'])
-                  if time.time() - int(n.get('minted_at') or 0) > COOLDOWN:
+                  # 服务端明确报“节点已离线”的，探活恢复前不再重签
+                  if not n.get('offline') and time.time() - int(n.get('minted_at') or 0) > COOLDOWN:
                       todo.append(n['name'])
+          if changed:
+              # alive 变了就重生成订阅，掉线节点自动从订阅里消失，恢复后自动回来
+              refresh_all.write_outputs(db)
           print('count=%d' % ok)
           print('total=%d' % len(vis))
           print('dead=%s' % ','.join(dead))
