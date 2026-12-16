@@ -89,15 +89,6 @@ proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
-  - name: "美国G5"
-    type: anytls
-    server: 185.173.225.38
-    port: 10022
-    password: "2342a187-9826-42fc-b256-326339b868cb"
-    sni: "noded11.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
   - name: "美国H5"
     type: anytls
     server: 185.173.225.70
@@ -130,7 +121,6 @@ proxy-groups:
       - "美国H3"
       - "美国G4"
       - "美国H4"
-      - "美国G5"
       - "美国H5"
       - "美国G6"
   - name: "自动选择"
@@ -148,7 +138,6 @@ proxy-groups:
       - "美国H3"
       - "美国G4"
       - "美国H4"
-      - "美国G5"
       - "美国H5"
       - "美国G6"
   - name: "负载均衡"
@@ -166,7 +155,6 @@ proxy-groups:
       - "美国H3"
       - "美国G4"
       - "美国H4"
-      - "美国G5"
       - "美国H5"
       - "美国G6"
   - name: "全球直连"
