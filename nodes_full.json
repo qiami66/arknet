@@ -218,9 +218,10 @@
    "proto": "anytls",
    "security": "tls",
    "sni": "noded15.gykisjdcth.top",
-   "password": "7323c7ee-2908-47af-93ac-7346c0bf3f93",
+   "password": "e01b19ca-3a17-4e08-a61c-72a2de71b1d9",
    "account": "uje545yx4ip",
-   "alive": true
+   "alive": true,
+   "minted_at": 1797454826
   },
   {
    "idx": 14,
@@ -289,7 +290,7 @@
   "anytls://025c21d4-8318-4f70-b405-cdf2f90a5177@185.173.225.36:10022/?sni=noded9.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG3",
   "anytls://57e645c7-0b7b-4023-8aa1-e32ec77053b4@185.173.225.68:10022/?sni=noded14.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH3",
   "anytls://ec838455-9fb0-42a7-9bcc-ef8f991a3be0@185.173.225.37:10022/?sni=noded10.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG4",
-  "anytls://7323c7ee-2908-47af-93ac-7346c0bf3f93@185.173.225.69:10022/?sni=noded15.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH4",
+  "anytls://e01b19ca-3a17-4e08-a61c-72a2de71b1d9@185.173.225.69:10022/?sni=noded15.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH4",
   "anytls://9846783d-55b7-4db6-9cd6-717f4c788285@185.173.225.70:10022/?sni=noded16.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH5",
   "hysteria2://9ab0ebaf-f934-4bb2-9bc9-0ae10d25c6ee@185.173.225.38:10023/?sni=noded11.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG6"
  ]
