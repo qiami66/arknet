@@ -1,4 +1,4 @@
-# 15 条 AnyTLS 线路 - mihomo >= v1.18.6
+# 14 条 AnyTLS 线路 - mihomo >= v1.18.6
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -22,15 +22,6 @@ proxies:
     port: 10022
     password: "58d05eb3-e4a3-484f-a6d9-bcb0bdedfb29"
     sni: "noded12.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
-  - name: "美国G2"
-    type: anytls
-    server: 185.173.225.35
-    port: 10022
-    password: "430d0e1f-4129-4f31-a4db-f3cd8ba4ab69"
-    sni: "noded8.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
@@ -118,7 +109,7 @@ proxies:
     type: anytls
     server: 38.65.92.228
     port: 10200
-    password: "287b758e-3105-461a-b428-9c3e285765b0"
+    password: "f898c27e-75a2-4651-a44d-f81841ec56ff"
     sni: "noded20.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -127,7 +118,7 @@ proxies:
     type: anytls
     server: 38.65.91.104
     port: 10200
-    password: "a00d0c8a-62ac-4d74-a54a-6be514059a54"
+    password: "d00c0cca-1b20-4828-bf99-2dfb0ce05118"
     sni: "noded22.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -136,7 +127,7 @@ proxies:
     type: anytls
     server: 38.255.16.44
     port: 10200
-    password: "30067430-ccdc-4768-a27c-34630020a3d5"
+    password: "71a06d09-80fa-4a70-99e7-50dca97fed05"
     sni: "noded21.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -150,7 +141,6 @@ proxy-groups:
       - "负载均衡"
       - "美国G1"
       - "美国H1"
-      - "美国G2"
       - "美国H2"
       - "美国G3"
       - "美国H3"
@@ -172,7 +162,6 @@ proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
-      - "美国G2"
       - "美国H2"
       - "美国G3"
       - "美国H3"
@@ -194,7 +183,6 @@ proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
-      - "美国G2"
       - "美国H2"
       - "美国G3"
       - "美国H3"
