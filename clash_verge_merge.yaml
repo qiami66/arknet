@@ -67,7 +67,7 @@ prepend-proxies:
     type: anytls
     server: 185.173.225.69
     port: 10022
-    password: "e01b19ca-3a17-4e08-a61c-72a2de71b1d9"
+    password: "c3e85912-746d-45dc-8f1f-3b17ae791bb6"
     sni: "noded15.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
