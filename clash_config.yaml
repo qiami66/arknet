@@ -1,4 +1,4 @@
-# 11 条 AnyTLS 线路 - mihomo >= v1.18.6
+# 14 条 AnyTLS 线路 - mihomo >= v1.18.6
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -105,6 +105,33 @@ proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
+  - name: "美国L3"
+    type: anytls
+    server: 38.65.92.228
+    port: 10200
+    password: "0bce17a1-837a-4cb4-a534-d7d41085e22f"
+    sni: "noded20.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
+  - name: "美国L4"
+    type: anytls
+    server: 38.65.91.104
+    port: 10200
+    password: "553548e0-c568-46ad-a7c2-63a43f838417"
+    sni: "noded22.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
+  - name: "美国L5"
+    type: anytls
+    server: 38.255.16.44
+    port: 10200
+    password: "a02b942f-fe23-468e-9766-bd233700c277"
+    sni: "noded21.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
 
 proxy-groups:
   - name: "PROXY"
@@ -123,6 +150,9 @@ proxy-groups:
       - "美国G6"
       - "美国L1"
       - "美国L2"
+      - "美国L3"
+      - "美国L4"
+      - "美国L5"
   - name: "自动选择"
     type: url-test
     url: "http://www.gstatic.com/generate_204"
@@ -141,6 +171,9 @@ proxy-groups:
       - "美国G6"
       - "美国L1"
       - "美国L2"
+      - "美国L3"
+      - "美国L4"
+      - "美国L5"
   - name: "负载均衡"
     type: load-balance
     strategy: round-robin
@@ -159,6 +192,9 @@ proxy-groups:
       - "美国G6"
       - "美国L1"
       - "美国L2"
+      - "美国L3"
+      - "美国L4"
+      - "美国L5"
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
