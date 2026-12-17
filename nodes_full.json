@@ -324,7 +324,7 @@
    "sni": "noded20.gykisjdcth.top",
    "password": "19e05549-ab9d-409f-9a55-27d7f5a76895",
    "account": "uplie5c68bp",
-   "alive": true,
+   "alive": false,
    "minted_at": 1797507036
   },
   {
@@ -367,7 +367,6 @@
   "anytls://6b93af18-7301-4b76-ade9-37066f3ed803@185.173.225.69:10022/?sni=noded15.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH4",
   "anytls://9846783d-55b7-4db6-9cd6-717f4c788285@185.173.225.70:10022/?sni=noded16.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH5",
   "hysteria2://9ab0ebaf-f934-4bb2-9bc9-0ae10d25c6ee@185.173.225.38:10023/?sni=noded11.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG6",
-  "anytls://19e05549-ab9d-409f-9a55-27d7f5a76895@38.65.92.228:10200/?sni=noded20.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL3",
   "anytls://20f5e401-c375-4b79-b3d1-d314ec9e688b@38.65.91.104:10200/?sni=noded22.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL4",
   "anytls://2a48f71f-bfe3-453b-8abd-b4e24c3e4c14@38.255.16.44:10200/?sni=noded21.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL5"
  ]
