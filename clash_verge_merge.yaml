@@ -18,6 +18,24 @@ prepend-proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
+  - name: "美国G2"
+    type: anytls
+    server: 185.173.225.35
+    port: 10022
+    password: "f13b9f55-a8ba-4783-ae2c-21ba8cd7a4e6"
+    sni: "noded8.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
+  - name: "美国H2"
+    type: anytls
+    server: 185.173.225.67
+    port: 10022
+    password: "3b00cd10-96b6-40fd-b70e-70140c3f2f1c"
+    sni: "noded13.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
   - name: "美国G3"
     type: anytls
     server: 185.173.225.36
@@ -96,6 +114,8 @@ prepend-proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
+      - "美国G2"
+      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
