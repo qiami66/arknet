@@ -288,13 +288,14 @@
    "nodeId": "1c60e720-dd8c-46f7-ad97-7fe1c10fb20b",
    "ingress": "noded18.gykisjdcth.top",
    "publicIp": "38.64.63.99",
-   "port": 0,
-   "proto": "",
+   "port": 10200,
+   "proto": "anytls",
    "security": "tls",
    "sni": "noded18.gykisjdcth.top",
-   "password": "",
+   "password": "c3bf4693-7e9f-4071-8ef7-d928088ed4fe",
    "account": "uplie5c68bp",
-   "alive": false
+   "alive": true,
+   "minted_at": 1797498086
   },
   {
    "idx": 19,
@@ -302,13 +303,14 @@
    "nodeId": "525fddaa-7957-4e96-a83c-1508e3580f9c",
    "ingress": "noded19.gykisjdcth.top",
    "publicIp": "209.146.116.209",
-   "port": 0,
-   "proto": "",
+   "port": 10200,
+   "proto": "anytls",
    "security": "tls",
    "sni": "noded19.gykisjdcth.top",
-   "password": "",
+   "password": "01aa08ec-58b1-4fcd-9a0f-81692ccf3185",
    "account": "uplie5c68bp",
-   "alive": false
+   "alive": true,
+   "minted_at": 1797498088
   },
   {
    "idx": 20,
@@ -316,13 +318,14 @@
    "nodeId": "e4f79c97-60c0-445f-9f50-03a475d0d2e7",
    "ingress": "noded20.gykisjdcth.top",
    "publicIp": "38.65.92.228",
-   "port": 0,
-   "proto": "",
+   "port": 10200,
+   "proto": "anytls",
    "security": "tls",
    "sni": "noded20.gykisjdcth.top",
-   "password": "",
+   "password": "f8f761dd-177b-499c-8254-f5f71a23b290",
    "account": "uplie5c68bp",
-   "alive": false
+   "alive": true,
+   "minted_at": 1797498089
   },
   {
    "idx": 21,
@@ -330,13 +333,14 @@
    "nodeId": "c215f6f2-606b-4767-9f55-467f9faa36df",
    "ingress": "noded22.gykisjdcth.top",
    "publicIp": "38.65.91.104",
-   "port": 0,
-   "proto": "",
+   "port": 10200,
+   "proto": "anytls",
    "security": "tls",
    "sni": "noded22.gykisjdcth.top",
-   "password": "",
+   "password": "3ec207fc-7b91-4ba9-8f36-0c54f4f77ca2",
    "account": "uplie5c68bp",
-   "alive": false
+   "alive": true,
+   "minted_at": 1797498090
   },
   {
    "idx": 22,
@@ -344,13 +348,14 @@
    "nodeId": "bd2f5208-33a8-4552-b6be-b352c95c4952",
    "ingress": "noded21.gykisjdcth.top",
    "publicIp": "38.255.16.44",
-   "port": 0,
-   "proto": "",
+   "port": 10200,
+   "proto": "anytls",
    "security": "tls",
    "sni": "noded21.gykisjdcth.top",
-   "password": "",
+   "password": "c6a5ff89-3378-4d38-9a2c-f7a23cccd524",
    "account": "uplie5c68bp",
-   "alive": false
+   "alive": true,
+   "minted_at": 1797498091
   }
  ],
  "live_uris": [
@@ -363,6 +368,11 @@
   "anytls://15e16b27-146a-44b0-85a9-bcad996e6da9@185.173.225.37:10022/?sni=noded10.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG4",
   "anytls://0ca8065c-b5ef-4dea-8b2a-cebbc9b04e50@185.173.225.69:10022/?sni=noded15.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH4",
   "anytls://9846783d-55b7-4db6-9cd6-717f4c788285@185.173.225.70:10022/?sni=noded16.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDH5",
-  "hysteria2://9ab0ebaf-f934-4bb2-9bc9-0ae10d25c6ee@185.173.225.38:10023/?sni=noded11.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG6"
+  "hysteria2://9ab0ebaf-f934-4bb2-9bc9-0ae10d25c6ee@185.173.225.38:10023/?sni=noded11.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG6",
+  "anytls://c3bf4693-7e9f-4071-8ef7-d928088ed4fe@38.64.63.99:10200/?sni=noded18.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL1",
+  "anytls://01aa08ec-58b1-4fcd-9a0f-81692ccf3185@209.146.116.209:10200/?sni=noded19.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL2",
+  "anytls://f8f761dd-177b-499c-8254-f5f71a23b290@38.65.92.228:10200/?sni=noded20.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL3",
+  "anytls://3ec207fc-7b91-4ba9-8f36-0c54f4f77ca2@38.65.91.104:10200/?sni=noded22.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL4",
+  "anytls://c6a5ff89-3378-4d38-9a2c-f7a23cccd524@38.255.16.44:10200/?sni=noded21.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL5"
  ]
 }
