@@ -1,4 +1,4 @@
-# 13 条 AnyTLS 线路 - mihomo >= v1.18.6
+# 15 条 AnyTLS 线路 - mihomo >= v1.18.6
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -96,11 +96,29 @@ proxies:
     sni: "noded11.gykisjdcth.top"
     skip-cert-verify: false
     udp: true
+  - name: "美国L1"
+    type: anytls
+    server: 38.64.63.99
+    port: 10200
+    password: "ecee32be-28b4-422b-afef-fc6314ddf3d8"
+    sni: "noded18.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
+  - name: "美国L2"
+    type: anytls
+    server: 209.146.116.209
+    port: 10200
+    password: "93eabd5d-86ab-475a-8eba-3a56b8436690"
+    sni: "noded19.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
   - name: "美国L3"
     type: anytls
     server: 38.65.92.228
     port: 10200
-    password: "f8f761dd-177b-499c-8254-f5f71a23b290"
+    password: "19e05549-ab9d-409f-9a55-27d7f5a76895"
     sni: "noded20.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -109,7 +127,7 @@ proxies:
     type: anytls
     server: 38.65.91.104
     port: 10200
-    password: "3ec207fc-7b91-4ba9-8f36-0c54f4f77ca2"
+    password: "20f5e401-c375-4b79-b3d1-d314ec9e688b"
     sni: "noded22.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -118,7 +136,7 @@ proxies:
     type: anytls
     server: 38.255.16.44
     port: 10200
-    password: "c6a5ff89-3378-4d38-9a2c-f7a23cccd524"
+    password: "2a48f71f-bfe3-453b-8abd-b4e24c3e4c14"
     sni: "noded21.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -140,6 +158,8 @@ proxy-groups:
       - "美国H4"
       - "美国H5"
       - "美国G6"
+      - "美国L1"
+      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
@@ -160,6 +180,8 @@ proxy-groups:
       - "美国H4"
       - "美国H5"
       - "美国G6"
+      - "美国L1"
+      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
@@ -180,6 +202,8 @@ proxy-groups:
       - "美国H4"
       - "美国H5"
       - "美国G6"
+      - "美国L1"
+      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
