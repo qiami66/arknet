@@ -1,4 +1,4 @@
-# 14 条 AnyTLS 线路 - mihomo >= v1.18.6
+# 11 条 AnyTLS 线路 - mihomo >= v1.18.6
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -22,15 +22,6 @@ proxies:
     port: 10022
     password: "58d05eb3-e4a3-484f-a6d9-bcb0bdedfb29"
     sni: "noded12.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
-  - name: "美国H2"
-    type: anytls
-    server: 185.173.225.67
-    port: 10022
-    password: "4fb19ca6-bc7e-4ac0-939b-29079cee7112"
-    sni: "noded13.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
@@ -87,24 +78,6 @@ proxies:
     sni: "noded11.gykisjdcth.top"
     skip-cert-verify: false
     udp: true
-  - name: "美国L1"
-    type: anytls
-    server: 38.64.63.99
-    port: 10200
-    password: "f34c3fd5-153f-44e8-af5c-f28104c5c49e"
-    sni: "noded18.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
-  - name: "美国L2"
-    type: anytls
-    server: 209.146.116.209
-    port: 10200
-    password: "156918fd-2234-4960-86b1-3692730fba11"
-    sni: "noded19.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
   - name: "美国L3"
     type: anytls
     server: 38.65.92.228
@@ -141,15 +114,12 @@ proxy-groups:
       - "负载均衡"
       - "美国G1"
       - "美国H1"
-      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
       - "美国H4"
       - "美国H5"
       - "美国G6"
-      - "美国L1"
-      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
@@ -162,15 +132,12 @@ proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
-      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
       - "美国H4"
       - "美国H5"
       - "美国G6"
-      - "美国L1"
-      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
@@ -183,15 +150,12 @@ proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
-      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
       - "美国H4"
       - "美国H5"
       - "美国G6"
-      - "美国L1"
-      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
