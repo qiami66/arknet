@@ -115,6 +115,33 @@ proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
+  - name: "美国L3"
+    type: anytls
+    server: 38.65.92.228
+    port: 10200
+    password: "fc329002-3586-4949-b9d9-d016e844364d"
+    sni: "noded20.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
+  - name: "美国L4"
+    type: anytls
+    server: 38.65.91.104
+    port: 10200
+    password: "bae3a50d-c21c-4430-ada4-f9b29e794e14"
+    sni: "noded22.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
+  - name: "美国L5"
+    type: anytls
+    server: 38.255.16.44
+    port: 10200
+    password: "49ff7746-3edc-48a8-9997-d2ae663fd996"
+    sni: "noded21.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
 
 proxy-groups:
   - name: "PROXY"
@@ -133,6 +160,9 @@ proxy-groups:
       - "美国G6"
       - "美国L1"
       - "美国L2"
+      - "美国L3"
+      - "美国L4"
+      - "美国L5"
   - name: "自动选择"
     type: url-test
     url: "http://www.gstatic.com/generate_204"
@@ -151,6 +181,9 @@ proxy-groups:
       - "美国G6"
       - "美国L1"
       - "美国L2"
+      - "美国L3"
+      - "美国L4"
+      - "美国L5"
   - name: "负载均衡"
     type: load-balance
     strategy: round-robin
@@ -169,6 +202,9 @@ proxy-groups:
       - "美国G6"
       - "美国L1"
       - "美国L2"
+      - "美国L3"
+      - "美国L4"
+      - "美国L5"
   - name: "全球直连"
     type: select
     proxies:
