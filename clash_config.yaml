@@ -1,4 +1,4 @@
-# 11 条 AnyTLS 线路 - mihomo >= v1.18.6
+# 15 条 AnyTLS 线路 - mihomo >= v1.18.6
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -22,6 +22,24 @@ proxies:
     port: 10022
     password: "58d05eb3-e4a3-484f-a6d9-bcb0bdedfb29"
     sni: "noded12.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
+  - name: "美国G2"
+    type: anytls
+    server: 185.173.225.35
+    port: 10022
+    password: "dc7f635a-e49c-4e5a-8106-ce28f515ea62"
+    sni: "noded8.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
+  - name: "美国H2"
+    type: anytls
+    server: 185.173.225.67
+    port: 10022
+    password: "e0e5c39a-02d0-4be8-8a21-1179d060afaf"
+    sni: "noded13.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
@@ -78,6 +96,24 @@ proxies:
     sni: "noded11.gykisjdcth.top"
     skip-cert-verify: false
     udp: true
+  - name: "美国L1"
+    type: anytls
+    server: 38.64.63.99
+    port: 10200
+    password: "5c1d2a5d-bd28-4901-b126-34e35dbb828f"
+    sni: "noded18.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
+  - name: "美国L2"
+    type: anytls
+    server: 209.146.116.209
+    port: 10200
+    password: "5d39d7e9-deab-4eea-9900-fbe6fb92057a"
+    sni: "noded19.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
   - name: "美国L3"
     type: anytls
     server: 38.65.92.228
@@ -114,12 +150,16 @@ proxy-groups:
       - "负载均衡"
       - "美国G1"
       - "美国H1"
+      - "美国G2"
+      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
       - "美国H4"
       - "美国H5"
       - "美国G6"
+      - "美国L1"
+      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
@@ -132,12 +172,16 @@ proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
+      - "美国G2"
+      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
       - "美国H4"
       - "美国H5"
       - "美国G6"
+      - "美国L1"
+      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
@@ -150,12 +194,16 @@ proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
+      - "美国G2"
+      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
       - "美国H4"
       - "美国H5"
       - "美国G6"
+      - "美国L1"
+      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
