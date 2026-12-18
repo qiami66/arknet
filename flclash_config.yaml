@@ -35,15 +35,6 @@ proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
-  - name: "美国G2"
-    type: anytls
-    server: 185.173.225.35
-    port: 10022
-    password: "433283d0-142c-4fe1-b7fe-622e13907a2b"
-    sni: "noded8.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
   - name: "美国H2"
     type: anytls
     server: 185.173.225.67
@@ -75,7 +66,7 @@ proxies:
     type: anytls
     server: 185.173.225.37
     port: 10022
-    password: "551ec31a-a409-4243-afba-f433bcea3480"
+    password: "1c79c5df-21c1-4958-b6bd-bdc4370d43e4"
     sni: "noded10.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -84,7 +75,7 @@ proxies:
     type: anytls
     server: 185.173.225.69
     port: 10022
-    password: "cd85450d-62bb-4316-986a-8e8e306791b0"
+    password: "7761d8e7-44f3-423e-8959-ba8e69e1ba6d"
     sni: "noded15.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -124,33 +115,6 @@ proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
-  - name: "美国L3"
-    type: anytls
-    server: 38.65.92.228
-    port: 10200
-    password: "fc329002-3586-4949-b9d9-d016e844364d"
-    sni: "noded20.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
-  - name: "美国L4"
-    type: anytls
-    server: 38.65.91.104
-    port: 10200
-    password: "bae3a50d-c21c-4430-ada4-f9b29e794e14"
-    sni: "noded22.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
-  - name: "美国L5"
-    type: anytls
-    server: 38.255.16.44
-    port: 10200
-    password: "49ff7746-3edc-48a8-9997-d2ae663fd996"
-    sni: "noded21.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
 
 proxy-groups:
   - name: "PROXY"
@@ -160,7 +124,6 @@ proxy-groups:
       - "负载均衡"
       - "美国G1"
       - "美国H1"
-      - "美国G2"
       - "美国H2"
       - "美国G3"
       - "美国H3"
@@ -170,9 +133,6 @@ proxy-groups:
       - "美国G6"
       - "美国L1"
       - "美国L2"
-      - "美国L3"
-      - "美国L4"
-      - "美国L5"
   - name: "自动选择"
     type: url-test
     url: "http://www.gstatic.com/generate_204"
@@ -182,7 +142,6 @@ proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
-      - "美国G2"
       - "美国H2"
       - "美国G3"
       - "美国H3"
@@ -192,9 +151,6 @@ proxy-groups:
       - "美国G6"
       - "美国L1"
       - "美国L2"
-      - "美国L3"
-      - "美国L4"
-      - "美国L5"
   - name: "负载均衡"
     type: load-balance
     strategy: round-robin
@@ -204,7 +160,6 @@ proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
-      - "美国G2"
       - "美国H2"
       - "美国G3"
       - "美国H3"
@@ -214,9 +169,6 @@ proxy-groups:
       - "美国G6"
       - "美国L1"
       - "美国L2"
-      - "美国L3"
-      - "美国L4"
-      - "美国L5"
   - name: "全球直连"
     type: select
     proxies:
