@@ -88,6 +88,24 @@ proxies:
     sni: "noded11.gykisjdcth.top"
     skip-cert-verify: false
     udp: true
+  - name: "美国L1"
+    type: anytls
+    server: 38.64.63.99
+    port: 10200
+    password: "66059e1c-8646-4905-9ab0-06c0f0c23a8a"
+    sni: "noded18.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
+  - name: "美国L2"
+    type: anytls
+    server: 209.146.116.209
+    port: 10200
+    password: "62eb298e-fec6-413b-a7c4-3530249bd7dc"
+    sni: "noded19.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
   - name: "美国L3"
     type: anytls
     server: 38.65.92.228
@@ -130,6 +148,8 @@ proxy-groups:
       - "美国H4"
       - "美国H5"
       - "美国G6"
+      - "美国L1"
+      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
@@ -148,6 +168,8 @@ proxy-groups:
       - "美国H4"
       - "美国H5"
       - "美国G6"
+      - "美国L1"
+      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
@@ -166,6 +188,8 @@ proxy-groups:
       - "美国H4"
       - "美国H5"
       - "美国G6"
+      - "美国L1"
+      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
