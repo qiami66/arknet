@@ -8,6 +8,3 @@ anytls://9846783d-55b7-4db6-9cd6-717f4c788285@185.173.225.70:10022/?sni=noded16.
 hysteria2://9ab0ebaf-f934-4bb2-9bc9-0ae10d25c6ee@185.173.225.38:10023/?sni=noded11.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDG6
 anytls://f4c28638-6581-4214-9f22-365f9116ee31@38.64.63.99:10200/?sni=noded18.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL1
 anytls://ab9c5afc-7ed7-4855-b9fb-3ddeb18251a2@209.146.116.209:10200/?sni=noded19.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL2
-anytls://f9e21a82-ddf1-41e0-9a5b-4def0db05f7f@38.65.92.228:10200/?sni=noded20.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL3
-anytls://e646c12a-4f19-4299-b350-551768361185@38.65.91.104:10200/?sni=noded22.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL4
-anytls://c79f7d96-12ad-44d1-8ac7-8f4c20e33d9f@38.255.16.44:10200/?sni=noded21.gykisjdcth.top&insecure=0#%E7%BE%8E%E5%9B%BDL5
