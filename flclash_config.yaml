@@ -35,24 +35,6 @@ proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
-  - name: "美国G2"
-    type: anytls
-    server: 185.173.225.35
-    port: 10022
-    password: "4eeeda95-9fa2-45e8-a959-9d6b7ecb8a11"
-    sni: "noded8.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
-  - name: "美国H2"
-    type: anytls
-    server: 185.173.225.67
-    port: 10022
-    password: "97e4859b-d5c9-4e61-8130-0ce75d37b24e"
-    sni: "noded13.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
   - name: "美国G3"
     type: anytls
     server: 185.173.225.36
@@ -106,24 +88,6 @@ proxies:
     sni: "noded11.gykisjdcth.top"
     skip-cert-verify: false
     udp: true
-  - name: "美国L1"
-    type: anytls
-    server: 38.64.63.99
-    port: 10200
-    password: "8ced91b8-acd4-4546-a875-ca9f38e1de4c"
-    sni: "noded18.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
-  - name: "美国L2"
-    type: anytls
-    server: 209.146.116.209
-    port: 10200
-    password: "8dfb04c1-130d-4cf6-bbcd-4f40fafec40f"
-    sni: "noded19.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
   - name: "美国L3"
     type: anytls
     server: 38.65.92.228
@@ -160,16 +124,12 @@ proxy-groups:
       - "负载均衡"
       - "美国G1"
       - "美国H1"
-      - "美国G2"
-      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
       - "美国H4"
       - "美国H5"
       - "美国G6"
-      - "美国L1"
-      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
@@ -182,16 +142,12 @@ proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
-      - "美国G2"
-      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
       - "美国H4"
       - "美国H5"
       - "美国G6"
-      - "美国L1"
-      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
@@ -204,16 +160,12 @@ proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
-      - "美国G2"
-      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
       - "美国H4"
       - "美国H5"
       - "美国G6"
-      - "美国L1"
-      - "美国L2"
       - "美国L3"
       - "美国L4"
       - "美国L5"
