@@ -35,24 +35,6 @@ proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
-  - name: "美国G2"
-    type: anytls
-    server: 185.173.225.35
-    port: 10022
-    password: "df2513e4-a1be-4fb4-b8c3-472ca0dfb422"
-    sni: "noded8.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
-  - name: "美国H2"
-    type: anytls
-    server: 185.173.225.67
-    port: 10022
-    password: "df65b7ef-195a-4814-bbd9-5649ed67db79"
-    sni: "noded13.gykisjdcth.top"
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    udp: true
   - name: "美国G3"
     type: anytls
     server: 185.173.225.36
@@ -110,7 +92,7 @@ proxies:
     type: anytls
     server: 38.64.63.99
     port: 10200
-    password: "05a39e90-746a-4a50-a494-a6ad92575aa6"
+    password: "84e64483-a52b-4161-9227-16f477dd52e8"
     sni: "noded18.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -119,7 +101,7 @@ proxies:
     type: anytls
     server: 209.146.116.209
     port: 10200
-    password: "120e0c14-70a7-4945-a299-3a998e248f80"
+    password: "84e05853-c9a3-46c4-86bd-ce95955162a0"
     sni: "noded19.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -160,8 +142,6 @@ proxy-groups:
       - "负载均衡"
       - "美国G1"
       - "美国H1"
-      - "美国G2"
-      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
@@ -182,8 +162,6 @@ proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
-      - "美国G2"
-      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
@@ -204,8 +182,6 @@ proxy-groups:
     proxies:
       - "美国G1"
       - "美国H1"
-      - "美国G2"
-      - "美国H2"
       - "美国G3"
       - "美国H3"
       - "美国G4"
