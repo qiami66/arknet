@@ -66,7 +66,7 @@ proxies:
     type: anytls
     server: 185.173.225.37
     port: 10022
-    password: "1c79c5df-21c1-4958-b6bd-bdc4370d43e4"
+    password: "7511165f-a7bb-4ab7-a597-83d3f9e73f00"
     sni: "noded10.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -75,7 +75,7 @@ proxies:
     type: anytls
     server: 185.173.225.69
     port: 10022
-    password: "7761d8e7-44f3-423e-8959-ba8e69e1ba6d"
+    password: "4a76bdac-26f7-44d9-a65c-2f74576b4691"
     sni: "noded15.gykisjdcth.top"
     client-fingerprint: chrome
     skip-cert-verify: false
@@ -115,6 +115,33 @@ proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     udp: true
+  - name: "美国L3"
+    type: anytls
+    server: 38.65.92.228
+    port: 10200
+    password: "2f005379-5889-43ff-a300-e5eac53b2a8c"
+    sni: "noded20.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
+  - name: "美国L4"
+    type: anytls
+    server: 38.65.91.104
+    port: 10200
+    password: "9b626cbd-67cd-4384-9d88-e127ddab549f"
+    sni: "noded22.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
+  - name: "美国L5"
+    type: anytls
+    server: 38.255.16.44
+    port: 10200
+    password: "af65592e-5e75-4b55-92de-b895d44b0e41"
+    sni: "noded21.gykisjdcth.top"
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    udp: true
 
 proxy-groups:
   - name: "PROXY"
@@ -133,6 +160,9 @@ proxy-groups:
       - "美国G6"
       - "美国L1"
       - "美国L2"
+      - "美国L3"
+      - "美国L4"
+      - "美国L5"
   - name: "自动选择"
     type: url-test
     url: "http://www.gstatic.com/generate_204"
@@ -151,6 +181,9 @@ proxy-groups:
       - "美国G6"
       - "美国L1"
       - "美国L2"
+      - "美国L3"
+      - "美国L4"
+      - "美国L5"
   - name: "负载均衡"
     type: load-balance
     strategy: round-robin
@@ -169,6 +202,9 @@ proxy-groups:
       - "美国G6"
       - "美国L1"
       - "美国L2"
+      - "美国L3"
+      - "美国L4"
+      - "美国L5"
   - name: "全球直连"
     type: select
     proxies:
